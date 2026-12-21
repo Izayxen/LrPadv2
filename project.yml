@@ -1,0 +1,33 @@
+name: LrPad
+options:
+  deploymentTarget:
+    iOS: "18.0"
+targets:
+  LrPad:
+    type: application
+    platform: iOS
+    sources:
+      - path: .
+        excludes:
+          - "*.yml"
+          - "*.md"
+          - "*.zip"
+          - ".gitignore"
+          - "build.yml"
+          - "*.log"
+    scheme: {}
+    info:
+      path: Info.plist
+      properties:
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        UILaunchScreen: {}
+        UIRequiresFullScreen: true
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.izayxen.lrpad
+        SWIFT_VERSION: "6.0"
+        TARGETED_DEVICE_FAMILY: "2"
